@@ -470,7 +470,7 @@ home = head("John Akande — Nigerian Figurative Artist & Painter, Lagos",
       </h1>
       <p class="hero__tag mono reveal">Paintings where sound becomes colour &mdash;<br />expressing Black culture, its identity, and the music that carries it.</p>
       <div class="hero__stage" data-parallax>
-        <button class="float f1" data-speed="-0.35" style="--r:-6deg" data-lightbox data-src="{big("young-virtuoso-i")}" data-title="Young Virtuoso I" data-meta="30 × 40 in · Acrylic on canvas · Available" data-note="A girl in pink plays the violin among the instruments of a quiet interior." data-enquire="Young Virtuoso I">
+        <button class="float f1" data-speed="-0.35" style="--r:-6deg" data-lightbox data-src="{big("young-virtuoso-i")}" data-title="Young Virtuoso I" data-meta="30 × 40 in · Acrylic on canvas · {'Sold' if by_slug['young-virtuoso-i'][4] else 'Available'}" data-note="A girl in pink plays the violin among the instruments of a quiet interior."{'' if by_slug['young-virtuoso-i'][4] else ' data-enquire="Young Virtuoso I"'}>
           {pic("young-virtuoso-i", "Young Virtuoso I: a girl in a pink dress plays the violin", "(max-width: 760px) 1px, 270px", lazy=False)}
         </button>
         <div class="float float--ghost f2" data-speed="0.12" style="--r:4deg" aria-hidden="true">
