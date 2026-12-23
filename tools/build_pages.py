@@ -216,8 +216,7 @@ FAQ_LD = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
 # Wording is tidied but the meaning is theirs; names are kept short. No contact details.
 # The first TESTI_SHOWN are visible; the rest open with "Read more".
 TESTIMONIALS = [
-    # A well-known buyer who asked for the purchase to stay confidential: credited discreetly, not by name.
-    ("Amazing work, bro!", "Private collector", "On receiving Young Virtuoso I, with its certificate of authenticity"),
+    ("Amazing work, bro!", "Olamide", "Collector, on receiving Young Virtuoso I"),
     ("I really admire your work. The way you use colour, texture and emotion is captivating. You&rsquo;re the first "
      "artist whose pieces have such a distinctive presence to me, and I can genuinely imagine living with one of them "
      "someday.", "Derek U.", "On discovering the work"),
