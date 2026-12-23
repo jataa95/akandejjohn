@@ -216,6 +216,8 @@ FAQ_LD = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
 # Wording is tidied but the meaning is theirs; names are kept short. No contact details.
 # The first TESTI_SHOWN are visible; the rest open with "Read more".
 TESTIMONIALS = [
+    # A well-known buyer who asked for the purchase to stay confidential: credited discreetly, not by name.
+    ("Amazing work, bro!", "Private collector", "On receiving Young Virtuoso I, with its certificate of authenticity"),
     ("I really admire your work. The way you use colour, texture and emotion is captivating. You&rsquo;re the first "
      "artist whose pieces have such a distinctive presence to me, and I can genuinely imagine living with one of them "
      "someday.", "Derek U.", "On discovering the work"),
@@ -236,7 +238,8 @@ TESTI_SHOWN = 3
 def testimonials_section():
     total = len(TESTIMONIALS)
     def card(i, t, n, c, extra=False):
-        return f"""          <figure class="tcard{' tcard--sm' if extra else ''}" style="--i:{i if not extra else i - TESTI_SHOWN}">
+        short = not extra and len(t) < 60
+        return f"""          <figure class="tcard{' tcard--sm' if extra else ''}{' tcard--short' if short else ''}" style="--i:{i if not extra else i - TESTI_SHOWN}">
             <span class="tcard__mark" aria-hidden="true">&ldquo;</span>
             <span class="tcard__n mono" aria-hidden="true">{i + 1:02d} / {total:02d}</span>
             <blockquote><p>{t}</p></blockquote>

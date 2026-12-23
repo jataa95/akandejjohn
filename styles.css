@@ -723,6 +723,8 @@ section + section { border-top: 1px solid var(--rule); }
 .tcard:hover figcaption::before { transform: scaleX(1); background: rgba(184,154,98,.55); }
 .tcard__name { font-size: 1.2rem; color: var(--gold-soft); }
 .tcard__ctx { text-transform: uppercase; letter-spacing: .16em; font-size: .6rem; color: var(--dim); }
+.tcard--short blockquote { display: flex; align-items: center; }
+.tcard--short p { font-size: clamp(2.2rem, 3.4vw, 3.2rem); line-height: 1.08; font-style: italic; color: var(--gold-soft); }
 .tcard--sm p { font-size: clamp(1.15rem, 1.35vw, 1.3rem); }
 .tcard--sm .tcard__n { margin-bottom: 1.8rem; }
 .tcard--sm .tcard__mark { font-size: 5rem; }
